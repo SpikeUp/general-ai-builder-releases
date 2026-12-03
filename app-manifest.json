@@ -1,5 +1,5 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "notes": "Download the file for your computer below; the Mac app updates itself.",
   "downloads": {
     "mac": "https://github.com/SpikeUp/general-ai-builder-releases/releases/latest/download/AI-Builder-macOS-AppleSilicon.zip",
@@ -9,10 +9,10 @@
     "linux": "https://github.com/SpikeUp/general-ai-builder-releases/releases/latest/download/AI-Builder-Linux-x64.tar.gz"
   },
   "sha256": {
-    "mac": "8f5515e80d405ba5ccb4f5c188c5d3e732e5a16b1076844d9fca91d52c625c90",
-    "mac-arm64": "8f5515e80d405ba5ccb4f5c188c5d3e732e5a16b1076844d9fca91d52c625c90",
-    "mac-x64": "5d0edb73864c428f306c4d5e36c86b0b8ddc27852e601896647204e30cc86ebd",
-    "win": "f12f6b04c50bc9a18afe78dc392a69667927fe666e97d665712b85cd02e96ba0",
-    "linux": "1166e4c0b43f9406142f0c1ff8cb70d90bfefaad5caf66940c963b197c37d9b7"
+    "mac": "15b41a41694d8fb69eb0cc0e0ad2df1e2e8a616cd1eb280c6ffad03d7cecabfe",
+    "mac-arm64": "15b41a41694d8fb69eb0cc0e0ad2df1e2e8a616cd1eb280c6ffad03d7cecabfe",
+    "mac-x64": "a119bc174f03b604442d49474e6d6f4b98026355a553c20b3a02d409b78eb73d",
+    "win": "ee0a7b0fe6183d4be314469d666a5bcdcea7b2bca787fc42d450592cb9218aaa",
+    "linux": "655f6ebecfc616b7d67d7d6e766b4fab369b3120c361d4f715b13c4f39af5096"
   }
 }
