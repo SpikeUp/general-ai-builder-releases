@@ -1,5 +1,5 @@
 {
-  "version": "1.0.34",
+  "version": "1.0.35",
   "notes": "Installers for Mac (.dmg / .pkg), Windows (Setup.exe) and Linux (install.sh). The Mac app updates itself.",
   "downloads": {
     "mac": "https://github.com/SpikeUp/general-ai-builder-releases/releases/latest/download/AI-Builder-macOS-AppleSilicon.zip",
@@ -9,11 +9,11 @@
     "linux": "https://github.com/SpikeUp/general-ai-builder-releases/releases/latest/download/AI-Builder-Linux-x64.tar.gz"
   },
   "sha256": {
-    "mac": "5f074142aaa946ee545194872a9c6fb453437093b3488f26ffdb4aefdf644063",
-    "mac-arm64": "5f074142aaa946ee545194872a9c6fb453437093b3488f26ffdb4aefdf644063",
-    "mac-x64": "65b95d76c1188af170cbd7e2c89ffd2c0359789dfb635b6282322d7cc97b8b6c",
-    "win": "883131a16d26d9331591c243cbe9af8ff13eaeccaf7b1ffc69f88db32810e46c",
-    "linux": "d2c6060d39282675367000f966c2cf35ae90fce4d17ae04bfe691d29d663982e"
+    "mac": "9c0a8b6faa23b534e4bda37fb2066ba6f7c8f65a7251b60ebcabded2b8e1ccca",
+    "mac-arm64": "9c0a8b6faa23b534e4bda37fb2066ba6f7c8f65a7251b60ebcabded2b8e1ccca",
+    "mac-x64": "e45228b7e8fe51bda0b3d0d2809beb746d6b54485f6e3fb4141df2e079061aaa",
+    "win": "999474779501c55101a97a17b3924062a5fe9fd21ed690a4b9b11bf2101a2820",
+    "linux": "156f5c35da3c1f6f02405bf186cb23fa82b871d020b045494ba72633dbc51009"
   },
   "artifacts": {
     "main": {
@@ -21,24 +21,24 @@
         "update": "https://github.com/SpikeUp/general-ai-builder-releases/releases/latest/download/AI-Builder-macOS-AppleSilicon.zip",
         "download": "https://github.com/SpikeUp/general-ai-builder-releases/releases/latest/download/AI-Builder-macOS-AppleSilicon.pkg",
         "dmg": "https://github.com/SpikeUp/general-ai-builder-releases/releases/latest/download/AI-Builder-macOS-AppleSilicon.dmg",
-        "updateSha256": "5f074142aaa946ee545194872a9c6fb453437093b3488f26ffdb4aefdf644063"
+        "updateSha256": "9c0a8b6faa23b534e4bda37fb2066ba6f7c8f65a7251b60ebcabded2b8e1ccca"
       },
       "mac-x64": {
         "update": "https://github.com/SpikeUp/general-ai-builder-releases/releases/latest/download/AI-Builder-macOS-Intel.zip",
         "download": "https://github.com/SpikeUp/general-ai-builder-releases/releases/latest/download/AI-Builder-macOS-Intel.pkg",
         "dmg": "https://github.com/SpikeUp/general-ai-builder-releases/releases/latest/download/AI-Builder-macOS-Intel.dmg",
-        "updateSha256": "65b95d76c1188af170cbd7e2c89ffd2c0359789dfb635b6282322d7cc97b8b6c"
+        "updateSha256": "e45228b7e8fe51bda0b3d0d2809beb746d6b54485f6e3fb4141df2e079061aaa"
       },
       "win-x64": {
         "update": "https://github.com/SpikeUp/general-ai-builder-releases/releases/latest/download/AI-Builder-Setup.exe",
         "download": "https://github.com/SpikeUp/general-ai-builder-releases/releases/latest/download/AI-Builder-Setup.exe",
-        "updateSha256": "883131a16d26d9331591c243cbe9af8ff13eaeccaf7b1ffc69f88db32810e46c"
+        "updateSha256": "999474779501c55101a97a17b3924062a5fe9fd21ed690a4b9b11bf2101a2820"
       },
       "linux-x64": {
         "update": "https://github.com/SpikeUp/general-ai-builder-releases/releases/latest/download/AI-Builder-Linux-x64.tar.gz",
         "download": "https://github.com/SpikeUp/general-ai-builder-releases/releases/latest/download/AI-Builder-Linux-x64.tar.gz",
         "installer": "https://github.com/SpikeUp/general-ai-builder-releases/releases/latest/download/AI-Builder-install.sh",
-        "updateSha256": "d2c6060d39282675367000f966c2cf35ae90fce4d17ae04bfe691d29d663982e"
+        "updateSha256": "156f5c35da3c1f6f02405bf186cb23fa82b871d020b045494ba72633dbc51009"
       }
     },
     "team": {
